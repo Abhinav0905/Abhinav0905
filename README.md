@@ -16,6 +16,7 @@ Dates use UTC and reflect the linked activity. Personal projects, reports, propo
 
 | Date | Project | Contribution | Status |
 | --- | --- | --- | --- |
+| Nov 30 | [Kubernetes client generator #315](https://github.com/kubernetes-client/gen/pull/315) | Updates the sync and asyncio Python generator scripts to default to OpenAPI Generator v7.27.0. Companion to [Kubernetes Python #2762](https://github.com/kubernetes-client/python/pull/2762). | Open, awaiting review |
 | Nov 29 | [Kubernetes #144535](https://github.com/kubernetes/kubernetes/pull/144535) | Adds API server response-size histogram tests for GET and LIST responses and verifies that POST is excluded. | Open, awaiting review |
 | Nov 26 | [Elasticsearch #166202](https://github.com/elastic/elasticsearch/pull/166202) | Added single-field mutation tests for two Google Vertex AI chat settings classes. | Merged after [maintainer approval](https://github.com/elastic/elasticsearch/pull/166202#pullrequestreview-6058373881) |
 | Nov 16 | [Temporal Python #423](https://github.com/temporalio/samples-python/pull/423) | Adds an Update-with-Start sample that returns authorization before a slower capture Activity finishes. | Open, awaiting review |
@@ -27,7 +28,7 @@ Dates use UTC and reflect the linked activity. Personal projects, reports, propo
 
 | Date | Project | Contribution | Status |
 | --- | --- | --- | --- |
-| Oct 27 | [Kubernetes Python #2762](https://github.com/kubernetes-client/python/pull/2762) | Regenerates the Python clients with shared legacy-model helpers. The measured compressed wheel is 11.15% smaller. | Open, awaiting review |
+| Oct 27 | [Kubernetes Python #2762](https://github.com/kubernetes-client/python/pull/2762) | Regenerates the Python clients with shared legacy-model helpers. The v7.27.0 update measured an 11.12% smaller compressed wheel. | Open, awaiting review |
 | Oct 19 | [OpenAPI Generator #24730](https://github.com/OpenAPITools/openapi-generator/pull/24730) | Shared Python legacy-model helpers across generated models. Generated source was 7.2% smaller in the tested sample. | Merged |
 
 ### September 2026
