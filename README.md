@@ -12,6 +12,12 @@ My public open-source work began with [issue reports in April 2024](#april-2024)
 
 Dates use UTC and reflect the linked activity. Personal projects, reports, proposals and reviews are separate from the upstream PRs I authored.
 
+### December 2026
+
+| Date | Project | Contribution | Status |
+| --- | --- | --- | --- |
+| Dec 2 | [Hugging Face Tokenizers #2793](https://github.com/huggingface/tokenizers/issues/2793#issuecomment-7353544312) | Published a [reproducible CPU benchmark](https://github.com/Abhinav0905/tokenizers/blob/6b4dc55b4f89c9d2bcc789c20327567ad59d17c7/benchmarks/decode_cpu_tensor_baseline.md) of token-ID conversion in streaming decode. On the one-token trace, `.item()` took 0.23 µs per chunk with `DecodeStream.step`, versus 0.68 µs with `.tolist()`, with identical decoded text. | Benchmark |
+
 ### November 2026
 
 | Date | Project | Contribution | Status |
