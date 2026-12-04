@@ -16,6 +16,7 @@ Dates use UTC and reflect the linked activity. Personal projects, reports, propo
 
 | Date | Project | Contribution | Status |
 | --- | --- | --- | --- |
+| Dec 4 | [Hugging Face Tokenizers #2818](https://github.com/huggingface/tokenizers/issues/2818#issuecomment-7420815899) | Benchmarked a Metaspace byte-buffer prototype with tokbench. Mistral was flat (+0.11%) and T5 was 3.09% slower. All 1,689,562 token IDs matched; final token offsets could not be verified. | Benchmark |
 | Dec 3 | [OpenAPI Generator #25958](https://github.com/OpenAPITools/openapi-generator/pull/25958) | Updates generated Go clients to accept explicit `null` alternatives in string enums while still rejecting invalid values. Addresses [issue #25957](https://github.com/OpenAPITools/openapi-generator/issues/25957). | Open draft PR |
 | Dec 2 | [Hugging Face Tokenizers #2793](https://github.com/huggingface/tokenizers/issues/2793#issuecomment-7353544312) | Published a [reproducible CPU benchmark](https://github.com/Abhinav0905/tokenizers/blob/6b4dc55b4f89c9d2bcc789c20327567ad59d17c7/benchmarks/decode_cpu_tensor_baseline.md) of token-ID conversion in streaming decode. On the one-token trace, `.item()` took 0.23 µs per chunk with `DecodeStream.step`, versus 0.68 µs with `.tolist()`, with identical decoded text. | Benchmark |
 
