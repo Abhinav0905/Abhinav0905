@@ -45,6 +45,7 @@ Dates use UTC and reflect the linked activity. A PR can appear at its opening an
 
 | Date | Project | Contribution | Status |
 | --- | --- | --- | --- |
+| Dec 6 | [Kubernetes Python #2835](https://github.com/kubernetes-client/python/pull/2835#pullrequestreview-6213043565) | Tested request timeouts against a local HTTP server: sync tuples worked, asyncio tuples raised `TypeError`, and `aiohttp.ClientTimeout` produced the expected read timeout. | PR review |
 | Dec 6 | [Kubernetes Python #2762](https://github.com/kubernetes-client/python/pull/2762) | Merged the regenerated sync and asyncio clients. The v7.27.0 PR measured an 11.12% smaller compressed wheel locally. | Merged |
 | Dec 6 | [Kubernetes client generator #315](https://github.com/kubernetes-client/gen/pull/315) | Merged the v7.27.0 generator pin for the sync and asyncio Python clients. | Merged |
 | Dec 4 | [PyTorch #208178](https://github.com/pytorch/pytorch/pull/208178) | Fixes compiled custom-op mutations on zero-stride tensor views. CPU `aot_eager` regression tests match eager mode for returned values, aliasing and backing-storage updates. Addresses [issue #208092](https://github.com/pytorch/pytorch/issues/208092). | Open draft PR |
