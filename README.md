@@ -6,16 +6,47 @@ I contribute focused fixes, tests, examples and performance work to open-source 
 
 [Portfolio](https://abhinav0905.github.io/) · [LinkedIn](https://www.linkedin.com/in/kumarabhinav05/) · [ORCID](https://orcid.org/0009-0009-1839-841X)
 
+## Open-source executive summary
+
+**8 merged upstream PRs** · **6 open (2 drafts)** · **9 project ecosystems**
+
+My latest merges connect a fix in [OpenAPI Generator](https://github.com/OpenAPITools/openapi-generator/pull/24730) to the Kubernetes Python SDK. [Generator #315](https://github.com/kubernetes-client/gen/pull/315) pins v7.27.0 for Python generation, and [Python #2762](https://github.com/kubernetes-client/python/pull/2762) regenerates the sync and asyncio clients with shared model helpers. In the PR's local comparison, the compressed wheel was **11.12% smaller**.
+
+### Contribution dashboard
+
+![PRs by project ecosystem: 8 merged, 4 open non-draft, 2 open drafts. Exact PR links follow.](assets/upstream-pr-dashboard.svg)
+
+Status checked Dec 6, 2026. Counts include only PRs I authored in external public repositories. Issues, reviews, benchmarks and maintainer-authored backports are tracked separately.
+
+### Merged upstream PRs
+
+| Project | PR | What changed | Merged (UTC) |
+| --- | --- | --- | --- |
+| Kubernetes Python | [#2762](https://github.com/kubernetes-client/python/pull/2762) | Regenerated sync and asyncio clients with shared model helpers; 11.12% smaller wheel in the local comparison | Dec 6, 2026 |
+| Kubernetes client generator | [#315](https://github.com/kubernetes-client/gen/pull/315) | Pinned the Python client generator to v7.27.0 | Dec 6, 2026 |
+| Elasticsearch | [#166202](https://github.com/elastic/elasticsearch/pull/166202) | Added single-field mutation tests for Google Vertex AI chat settings | Nov 26, 2026 |
+| Elasticsearch | [#156238](https://github.com/elastic/elasticsearch/pull/156238) | Fixed source filtering for field names with literal backslashes | Nov 6, 2026 |
+| OpenAPI Generator | [#24730](https://github.com/OpenAPITools/openapi-generator/pull/24730) | Shared Python model helpers; 7.2% less generated Python source in the checked-in sample | Oct 19, 2026 |
+| CALL-E | [#466](https://github.com/CALLE-AI/awesome-phone-call-agents/pull/466) | Added a phone-agent outage-support coordination example | Sep 14, 2026 |
+| Prefect | [#22760](https://github.com/PrefectHQ/prefect/pull/22760) | Fixed how the UI displays nested deployment parameters | Aug 13, 2026 |
+| Temporal Python samples | [#343](https://github.com/temporalio/samples-python/pull/343) | Added a LiteLLM Activity sample with tests and documentation | Aug 11, 2026 |
+
+**Open, non-draft:** [Kubernetes #144535](https://github.com/kubernetes/kubernetes/pull/144535) · [Temporal #423](https://github.com/temporalio/samples-python/pull/423) · [VS Code #331297](https://github.com/microsoft/vscode/pull/331297) · [DataHub #147](https://github.com/datahub-project/datahub-skills/pull/147)
+
+**Open drafts:** [OpenAPI Generator #25958](https://github.com/OpenAPITools/openapi-generator/pull/25958) · [PyTorch #208178](https://github.com/pytorch/pytorch/pull/208178)
+
 ## Open-source activity by month
 
 My public open-source work began with [issue reports in April 2024](#april-2024). I published a [Python package](#january-2025) and started a [PyTorch transformer project](#july-2025) in 2025. In 2026, I added upstream fixes, examples, reviews and technical proposals.
 
-Dates use UTC and reflect the linked activity. Personal projects, reports, proposals and reviews are separate from the upstream PRs I authored.
+Dates use UTC and reflect the linked activity. A PR can appear at its opening and merge dates, but the dashboard counts it once. Personal projects, reports, proposals and reviews remain separate.
 
 ### December 2026
 
 | Date | Project | Contribution | Status |
 | --- | --- | --- | --- |
+| Dec 6 | [Kubernetes Python #2762](https://github.com/kubernetes-client/python/pull/2762) | Merged the regenerated sync and asyncio clients. The v7.27.0 PR measured an 11.12% smaller compressed wheel locally. | Merged |
+| Dec 6 | [Kubernetes client generator #315](https://github.com/kubernetes-client/gen/pull/315) | Merged the v7.27.0 generator pin for the sync and asyncio Python clients. | Merged |
 | Dec 4 | [PyTorch #208178](https://github.com/pytorch/pytorch/pull/208178) | Fixes compiled custom-op mutations on zero-stride tensor views. CPU `aot_eager` regression tests match eager mode for returned values, aliasing and backing-storage updates. Addresses [issue #208092](https://github.com/pytorch/pytorch/issues/208092). | Open draft PR |
 | Dec 4 | [Hugging Face Tokenizers #2818](https://github.com/huggingface/tokenizers/issues/2818#issuecomment-7420815899) | Benchmarked a Metaspace byte-buffer prototype with tokbench. Mistral was flat (+0.11%) and T5 was 3.09% slower. All 1,689,562 token IDs matched; final token offsets could not be verified. | Benchmark |
 | Dec 3 | [OpenAPI Generator #25958](https://github.com/OpenAPITools/openapi-generator/pull/25958) | Updates generated Go clients to accept explicit `null` alternatives in string enums while still rejecting invalid values. Addresses [issue #25957](https://github.com/OpenAPITools/openapi-generator/issues/25957). | Open draft PR |
@@ -25,7 +56,7 @@ Dates use UTC and reflect the linked activity. Personal projects, reports, propo
 
 | Date | Project | Contribution | Status |
 | --- | --- | --- | --- |
-| Nov 30 | [Kubernetes client generator #315](https://github.com/kubernetes-client/gen/pull/315) | Updates the sync and asyncio Python generator scripts to default to OpenAPI Generator v7.27.0. Companion to [Kubernetes Python #2762](https://github.com/kubernetes-client/python/pull/2762). | Open, awaiting review |
+| Nov 30 | [Kubernetes client generator #315](https://github.com/kubernetes-client/gen/pull/315) | Opened the companion PR to pin OpenAPI Generator v7.27.0 for both Python clients. | [Merged Dec 6](#december-2026) |
 | Nov 29 | [Kubernetes #144535](https://github.com/kubernetes/kubernetes/pull/144535) | Adds API server response-size histogram tests for GET and LIST responses and verifies that POST is excluded. | Open, awaiting review |
 | Nov 26 | [Elasticsearch #166202](https://github.com/elastic/elasticsearch/pull/166202) | Added single-field mutation tests for two Google Vertex AI chat settings classes. | Merged after [maintainer approval](https://github.com/elastic/elasticsearch/pull/166202#pullrequestreview-6058373881) |
 | Nov 16 | [Temporal Python #423](https://github.com/temporalio/samples-python/pull/423) | Adds an Update-with-Start sample that returns authorization before a slower capture Activity finishes. | Open, awaiting review |
@@ -37,7 +68,7 @@ Dates use UTC and reflect the linked activity. Personal projects, reports, propo
 
 | Date | Project | Contribution | Status |
 | --- | --- | --- | --- |
-| Oct 27 | [Kubernetes Python #2762](https://github.com/kubernetes-client/python/pull/2762) | Regenerates the Python clients with shared legacy-model helpers. The v7.27.0 update measured an 11.12% smaller compressed wheel. | Open, awaiting review |
+| Oct 27 | [Kubernetes Python #2762](https://github.com/kubernetes-client/python/pull/2762) | Opened the downstream PR to regenerate the Python clients with shared legacy-model helpers. | [Merged Dec 6](#december-2026) |
 | Oct 19 | [OpenAPI Generator #24730](https://github.com/OpenAPITools/openapi-generator/pull/24730) | Shared Python legacy-model helpers across generated models. Generated source was 7.2% smaller in the tested sample. | Merged |
 
 ### September 2026
