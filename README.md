@@ -8,20 +8,23 @@ I contribute focused fixes, tests, examples and performance work to open-source 
 
 ## Open-source executive summary
 
-**8 merged upstream PRs** · **8 open (4 drafts)** · **9 project ecosystems**
+**9 merged upstream PRs** · **7 open (4 drafts)** · **9 project ecosystems**
 
-My latest merges connect a fix in [OpenAPI Generator](https://github.com/OpenAPITools/openapi-generator/pull/24730) to the Kubernetes Python SDK. [Generator #315](https://github.com/kubernetes-client/gen/pull/315) pins v7.27.0 for Python generation, and [Python #2762](https://github.com/kubernetes-client/python/pull/2762) regenerates the sync and asyncio clients with shared model helpers. In the PR's local comparison, the compressed wheel was **11.12% smaller**.
+My latest merge, [VS Code #331297](https://github.com/microsoft/vscode/pull/331297), fixes a double conversion that inflated process memory in `code --status`. A [maintainer verified the fix on Linux](https://github.com/microsoft/vscode/pull/331297#issuecomment-7949814113).
+
+Two related Kubernetes merges connect a fix in [OpenAPI Generator](https://github.com/OpenAPITools/openapi-generator/pull/24730) to the Kubernetes Python SDK. [Generator #315](https://github.com/kubernetes-client/gen/pull/315) pins v7.27.0 for Python generation, and [Python #2762](https://github.com/kubernetes-client/python/pull/2762) regenerates the sync and asyncio clients with shared model helpers. In the PR's local comparison, the compressed wheel was **11.12% smaller**.
 
 ### Contribution dashboard
 
-![PRs by project ecosystem: 8 merged, 4 open non-draft, 4 open drafts. Exact PR links follow.](assets/upstream-pr-dashboard.svg)
+![PRs by project ecosystem: 9 merged, 3 open non-draft, 4 open drafts. Exact PR links follow.](assets/upstream-pr-dashboard.svg)
 
-Status checked Dec 10, 2026. Counts include only PRs I authored in external public repositories. Issues, reviews, benchmarks and maintainer-authored backports are tracked separately.
+Status checked Dec 23, 2026. Counts include only PRs I authored in external public repositories. Issues, reviews, benchmarks and maintainer-authored backports are tracked separately.
 
 ### Merged upstream PRs
 
 | Project | PR | What changed | Merged (UTC) |
 | --- | --- | --- | --- |
+| Microsoft VS Code | [#331297](https://github.com/microsoft/vscode/pull/331297) | Fixed the double memory conversion in `code --status` | Dec 23, 2026 |
 | Kubernetes Python | [#2762](https://github.com/kubernetes-client/python/pull/2762) | Regenerated sync and asyncio clients with shared model helpers; 11.12% smaller wheel in the local comparison | Dec 6, 2026 |
 | Kubernetes client generator | [#315](https://github.com/kubernetes-client/gen/pull/315) | Pinned the Python client generator to v7.27.0 | Dec 6, 2026 |
 | Elasticsearch | [#166202](https://github.com/elastic/elasticsearch/pull/166202) | Added single-field mutation tests for Google Vertex AI chat settings | Nov 26, 2026 |
@@ -31,7 +34,7 @@ Status checked Dec 10, 2026. Counts include only PRs I authored in external publ
 | Prefect | [#22760](https://github.com/PrefectHQ/prefect/pull/22760) | Fixed how the UI displays nested deployment parameters | Aug 13, 2026 |
 | Temporal Python samples | [#343](https://github.com/temporalio/samples-python/pull/343) | Added a LiteLLM Activity sample with tests and documentation | Aug 11, 2026 |
 
-**Open, non-draft:** [Kubernetes #144535](https://github.com/kubernetes/kubernetes/pull/144535) · [Temporal #423](https://github.com/temporalio/samples-python/pull/423) · [VS Code #331297](https://github.com/microsoft/vscode/pull/331297) · [DataHub #147](https://github.com/datahub-project/datahub-skills/pull/147)
+**Open, non-draft:** [Kubernetes #144535](https://github.com/kubernetes/kubernetes/pull/144535) · [Temporal #423](https://github.com/temporalio/samples-python/pull/423) · [DataHub #147](https://github.com/datahub-project/datahub-skills/pull/147)
 
 **Open drafts:** [DataHub #22130](https://github.com/datahub-project/datahub/pull/22130) · [OpenAPI Generator #26016](https://github.com/OpenAPITools/openapi-generator/pull/26016) · [OpenAPI Generator #25958](https://github.com/OpenAPITools/openapi-generator/pull/25958) · [PyTorch #208178](https://github.com/pytorch/pytorch/pull/208178)
 
@@ -45,6 +48,7 @@ Dates use UTC and reflect the linked activity. A PR can appear at its opening an
 
 | Date | Project | Contribution | Status |
 | --- | --- | --- | --- |
+| Dec 23 | [VS Code #331297](https://github.com/microsoft/vscode/pull/331297) | Fixed inflated process memory in `code --status` by removing a double unit conversion. A maintainer [verified the fix on Linux](https://github.com/microsoft/vscode/pull/331297#issuecomment-7949814113). | Merged |
 | Dec 10 | [DataHub #22130](https://github.com/datahub-project/datahub/pull/22130) | Adds opt-in ingestion for archived Hex projects so stateful ingestion can keep them in the catalog. Addresses [issue #22087](https://github.com/datahub-project/datahub/issues/22087). | Open draft PR |
 | Dec 8 | [OpenAPI Generator #26016](https://github.com/OpenAPITools/openapi-generator/pull/26016) | Keeps URL-encoded array values in the request body for generated Spring Cloud Feign clients without changing Spring MVC server binding. Addresses [issue #26011](https://github.com/OpenAPITools/openapi-generator/issues/26011). | Open draft PR |
 | Dec 6 | [Kubernetes Python #2835](https://github.com/kubernetes-client/python/pull/2835#pullrequestreview-6213043565) | Tested request timeouts against a local HTTP server: sync tuples worked, asyncio tuples raised `TypeError`, and `aiohttp.ClientTimeout` produced the expected read timeout. | PR review |
@@ -98,7 +102,7 @@ Dates use UTC and reflect the linked activity. A PR can appear at its opening an
 | Aug 17 | [CPython #155901](https://github.com/python/cpython/issues/155901#issuecomment-5320288395) | Proposed profiling repeated serialization of nested frozensets and checking reference sharing before reusing serialized bytes. | Scope proposal |
 | Aug 17 | [OpenTelemetry Python #5136](https://github.com/open-telemetry/opentelemetry-python/issues/5136#issuecomment-5320259614) | Checked the proposed TraceState boundaries against W3C Trace Context Levels 1 and 2 and found that the reported length examples were already valid. | Discussion |
 | Aug 17 | [Temporal #11594](https://github.com/temporalio/temporal/issues/11594#issuecomment-5319662083) | Identified two PostgreSQL visibility upgrade paths that a combined table rewrite would need to preserve. | Scope proposal |
-| Aug 17 | [VS Code #331297](https://github.com/microsoft/vscode/pull/331297) | Fixes the double memory conversion in `code --status`. | Open, awaiting review |
+| Aug 17 | [VS Code #331297](https://github.com/microsoft/vscode/pull/331297) | Opened the fix for the double memory conversion in `code --status`. | [Merged Dec 23](#december-2026) |
 | Aug 17 | [VS Code #331296](https://github.com/microsoft/vscode/issues/331296) | Reported that `code --status` converts process memory twice on macOS and Linux. | Issue report |
 | Aug 14 | [Temporal #11569](https://github.com/temporalio/temporal/issues/11569#issuecomment-5296740112) | Proposed clamping and formatting Nexus request timeouts separately from any change to expired-task dispatch. | Scope proposal |
 | Aug 13 | [VS Code #194322](https://github.com/microsoft/vscode/issues/194322#issuecomment-5286070692) | Traced a separate `code --status` unit-conversion bug while investigating Process Explorer memory reporting. | Discussion |
